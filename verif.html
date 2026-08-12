@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Verifica tu cuenta</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html, body {
+    height: 100%;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #d9d9d9;
+  }
+
+  .phone-screen {
+    width: 100%;
+    max-width: 430px;
+    min-height: 100vh;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Header */
+  .header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: clamp(18px, 4vh, 26px) 20px;
+    border-bottom: 1px solid #eeeeee;
+  }
+
+  .back-btn {
+    position: absolute;
+    left: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #7c3aed;
+    display: flex;
+    align-items: center;
+    padding: 4px;
+  }
+
+  .back-btn svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .header-title {
+    font-size: 17px;
+    font-weight: 700;
+    color: #1a1a1a;
+  }
+
+  /* Illustration */
+  .illustration-wrap {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: clamp(24px, 5vh, 40px) 20px clamp(16px, 4vh, 30px);
+  }
+
+  .illustration-wrap img {
+    width: clamp(200px, 55vw, 260px);
+    height: auto;
+    object-fit: contain;
+  }
+
+  /* Content */
+  .content {
+    width: 100%;
+    padding: 0 24px;
+    flex: 1;
+  }
+
+  .main-heading {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a1a1a;
+    text-align: center;
+    line-height: 1.3;
+    margin-bottom: 28px;
+  }
+
+  .bullet-list {
+    list-style: none;
+    margin-bottom: 26px;
+  }
+
+  .bullet-list li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 18px;
+    font-size: 16px;
+    color: #2b2b2b;
+    line-height: 1.4;
+  }
+
+  .bullet-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #2b2b2b;
+    font-size: 16px;
+  }
+
+  .info-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: #eaf1fb;
+    border-left: 4px solid #2f80c9;
+    border-radius: 6px;
+    padding: 16px;
+    margin-bottom: 28px;
+  }
+
+  .info-box svg {
+    width: 22px;
+    height: 22px;
+    color: #2f80c9;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .info-box p {
+    font-size: 14.5px;
+    color: #2b2b2b;
+    line-height: 1.4;
+  }
+
+  /* Footer */
+  .footer {
+    width: 100%;
+    padding: 0 24px clamp(20px, 4vh, 32px);
+  }
+
+  .comenzar-btn {
+    width: 100%;
+    padding: 18px;
+    border: none;
+    border-radius: 30px;
+    background: #7c3aed;
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+
+  .comenzar-btn:hover {
+    background: #6d28d9;
+  }
+
+  .footer-text {
+    margin-top: 18px;
+    font-size: 11px;
+    color: #9a98a8;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<div class="phone-screen">
+
+  <div class="header">
+    <button class="back-btn" id="backBtn" aria-label="Regresar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="19" y1="12" x2="5" y2="12"></line>
+        <polyline points="12 19 5 12 12 5"></polyline>
+      </svg>
+    </button>
+    <div class="header-title">Verifica tu cuenta</div>
+  </div>
+
+  <div class="illustration-wrap">
+    <img src="ine.jpg" alt="Verifica tu cuenta con tu INE">
+  </div>
+
+  <div class="content">
+    <div class="main-heading">Antes de continuar considera lo siguiente:</div>
+
+    <ul class="bullet-list">
+      <li>Asegúrate de que tu cámara frontal y trasera estén limpias y funcionen.</li>
+      <li>Ten a la mano tu identificación oficial.</li>
+      <li>Busca un lugar bien iluminado.</li>
+      <li>No uses lentes, gorra o cubreboca.</li>
+    </ul>
+
+    <div class="info-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"></circle>
+        <line x1="12" y1="16" x2="12" y2="12"></line>
+        <line x1="12" y1="8" x2="12.01" y2="8"></line>
+      </svg>
+      <p>Recuerda dar acceso a la cámara en la configuración de tu dispositivo.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <button class="comenzar-btn" id="comenzarBtn">Comenzar</button>
+    <div class="footer-text">Compropago S.A. de C.V. Institución de Fondos de Pago Electrónico</div>
+  </div>
+
+</div>
+
+<script>
+  document.getElementById('backBtn').addEventListener('click', () => {
+    alert('Regresando a la pantalla anterior...');
+  });
+
+  document.getElementById('comenzarBtn').addEventListener('click', () => {
+    window.location.href = 'ine.html';
+  });
+</script>
+
+</body>
+</html>
